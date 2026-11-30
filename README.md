@@ -1,6 +1,8 @@
 Here are some of my recent projects:
 
-<a href="/swiftpascal">Swift Pascal (Swift)</a>
+<a href="/jankwins">Jank Wins (jank)</a>
+<br><a href="/chess">Chess (Icon)</a>
+<br><a href="/swiftpascal">Swift Pascal (Swift)</a>
 <br><a href="/gargoyled">Gargoyled (C++)</a>
 <br><a href="/claudine">Claudine (Swift)</a>
 <br><a href="/claujure">Claujure (Clojure)</a>
@@ -31,5 +33,3 @@ Here are some (ancient) projects I'm (still) fiddling with:
 <br>
 <a href="/buzzquizrb">Buzzquiz (Ruby)</a>
 <br><a href="/pong">Pong (Pascal)</a>
-<br>
-<a href="/chess">Chess (Icon)</a>
