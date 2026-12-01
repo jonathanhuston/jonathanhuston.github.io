@@ -1,6 +1,7 @@
 Here are some of my recent (and not-so-recent) projects:
 
-<a href="/jankwins">Jank Wins (jank)</a>
+<a href="/cljsh">cljsh (Clojure)</a>
+<br><a href="/jankwins">Jank Wins (jank)</a>
 <br><a href="/chess">Chess (Icon)</a>
 <br><a href="/swiftpascal">Swift Pascal (Swift)</a>
 <br><a href="/gargoyled">Gargoyled (C++)</a>
