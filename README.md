@@ -1,4 +1,4 @@
-Here are some of my recent projects:
+Here are some of my recent (and not-so-recent) projects:
 
 <a href="/jankwins">Jank Wins (jank)</a>
 <br><a href="/chess">Chess (Icon)</a>
@@ -24,12 +24,14 @@ Here are some of my recent projects:
 <a href="/connect4">Connect4 (Clojure)</a>
 <br><a href="/buzzquiz">Buzzquiz (Swift)</a>
 <br>
+<a href="/buzzquizrb">Buzzquiz (Ruby)</a>
+<br>
+<a href="/pong">Pong (Pascal)</a>
+<br>
 
-Here are some (ancient) projects I'm (still) fiddling with:
+Here are projects I would still be fiddling with if a 64-bit version of the compiler were finally available:
 
 <a href="/othello">Othello (Red)</a>
 <br>
 <a href="/tictactoe-red">Tic Tac Toe (Red)</a>
-<br>
-<a href="/buzzquizrb">Buzzquiz (Ruby)</a>
-<br><a href="/pong">Pong (Pascal)</a>
+
