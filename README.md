@@ -1,6 +1,7 @@
 Here are some of my recent (and not-so-recent) projects:
 
-<a href="/clechecs">Cléchecs (Clojure, 2026)</a>
+<a href="/clechecs">Desdemona (Desdemona, 2026)</a>
+<br><a href="/clechecs">Cléchecs (Clojure, 2026)</a>
 <br><a href="/cljsh">cljsh (Clojure, 2026)</a>
 <br><a href="/jankwins">Jank Wins (jank, 2026)</a>
 <br><a href="/swiftpascal">Swift Pascal (Swift, 2026)</a>
