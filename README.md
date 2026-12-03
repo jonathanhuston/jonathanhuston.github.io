@@ -26,13 +26,9 @@ Here are some of my recent (and not-so-recent) projects:
 <br>
 <a href="/buzzquizrb">Buzzquiz (Ruby, 2020)</a>
 <br><a href="/penguinmath">Penguin Math (Elm/Python, 2019)</a>
+<br><a href="/othello">Othello (Red, 2019/2026)</a>
+<br>
+<a href="/tictactoe-red">Tic Tac Toe (Red, 2018/2026)</a>
 <br><a href="/chess">Chess (Icon, 2005/2026)</a>
 <br><a href="/pong">Pong (Pascal, 1988)</a>
-<br>
-
-Here are projects I would still be fiddling with if a 64-bit version of the compiler were finally available:
-
-<a href="/othello">Othello (Red, 2019)</a>
-<br>
-<a href="/tictactoe-red">Tic Tac Toe (Red, 2019)</a>
 
