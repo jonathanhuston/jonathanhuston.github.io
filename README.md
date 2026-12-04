@@ -27,7 +27,7 @@ Interactive fiction parser enhancement:
 
 <a href="/gargoyled">Gargoyled (C++, 2026)</a>
 
-Tools that are helpful for development work:
+Tools for development work:
 
 <a href="/red-swift">Swift Red (Red/Swift, 2026)</a>
 <br>
@@ -44,7 +44,7 @@ Tools that are helpful for development work:
 <br>
 <a href="/hy-macros">Hy Macros (Hy, 2021)</a>
 
-Tools that are helpful for translation work:
+Tools for translation work:
 
 <a href="/slatescript-tools">Slatescript Tools (Clojure, 2020/2023)</a>
 <br>
