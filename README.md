@@ -11,6 +11,8 @@ Other board and quiz games programmed in a variety of languages:
 <br><a href="/clechecs">Cléchecs (Clojure, 2026)</a>
 <br><a href="/jankwins">Jank Wins (jank, 2026)</a>
 <br><a href="/swiftpong">SwiftPong (Swift, 2026)</a>
+<br>
+<a href="https://qirkat.com/play/">Qirkat (Gleam, 2026)</a>
 <br><a href="/buzzquiz">Buzzquiz (Swift, 2021)</a>
 <br>
 <a href="/connect4">Connect4 (Clojure, 2020/2026)</a>
