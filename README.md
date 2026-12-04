@@ -1,6 +1,6 @@
 My board game apps available in the Apple App Store:
 
-<a href="/qirkat">Qirkat (Swift, 2021)</a>
+<a href="https://apps.apple.com/us/app/qirkat/id1552978807">Qirkat (Swift, 2021)</a>
 <br><a href="/diamondchess">Diamond Chess (Swift, 2021)</a>
 <br><a href="/tictactoe">Tic Tac Toe (Swift, 2021)</a>
 
