@@ -6,7 +6,8 @@ My board game apps available in the Apple App Store:
 
 Other board and quiz games programmed in a variety of languages:
 
-<a href="/cleckers">Cleckers (Clojure/HumbleUI, 2026)</a>
+<a href="/alquerque">Alquerque (Tauri/Gleam, 2026)</a>
+<br><a href="/cleckers">Cleckers (Clojure/HumbleUI, 2026)</a>
 <br><a href="/iago">Iago (Racket, 2026)</a>
 <br><a href="/desdemona">Desdemona (Tauri/ClojureScript, 2026)</a>
 <br><a href="/clechecs">Cléchecs (Clojure/cljfx, 2026)</a>
