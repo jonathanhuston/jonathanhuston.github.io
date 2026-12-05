@@ -6,18 +6,19 @@ My board game apps available in the Apple App Store:
 
 Other board and quiz games programmed in a variety of languages:
 
-<a href="/iago">Iago (Racket, 2026)</a>
+<a href="/cleckers">Cleckers (Clojure/HumbleUI, 2026)</a>
+<br><a href="/iago">Iago (Racket, 2026)</a>
 <br><a href="/desdemona">Desdemona (Tauri/ClojureScript, 2026)</a>
-<br><a href="/clechecs">Cléchecs (Clojure, 2026)</a>
-<br><a href="/jankwins">Jank Wins (jank, 2026)</a>
+<br><a href="/clechecs">Cléchecs (Clojure/cljfx, 2026)</a>
+<br><a href="/jankwins">Jank Wins (jank/cairo, 2026)</a>
 <br><a href="/swiftpong">SwiftPong (Swift, 2026)</a>
 <br><a href="/qirkat-gleam">Qirkat (Gleam, 2026)</a>
 <br><a href="/buzzquiz">Buzzquiz (Swift, 2021)</a>
 <br>
-<a href="/connect4">Connect4 (Clojure, 2020/2026)</a>
+<a href="/connect4">Connect4 (Clojure/Quil, 2020/2026)</a>
 <br>
 <a href="/buzzquizrb">Buzzquiz (Ruby, 2020)</a>
-<br><a href="/penguinmath">Penguin Math (Elm/Python, 2019)</a>
+<br><a href="/penguinmath">Penguin Math (Python/Elm, 2019)</a>
 <br><a href="/othello">Othello (Red, 2019/2026)</a>
 <br>
 <a href="/tictactoe-red">Tic Tac Toe (Red, 2018/2026)</a>
@@ -30,16 +31,16 @@ Interactive fiction parser enhancement:
 
 Tools for development work:
 
-<a href="/red-swift">Swift Red (Red/Swift, 2026)</a>
+<a href="/red-swift">Swift Red (Swift/Red, 2026)</a>
 <br>
-<a href="/cljsh">cljsh (Clojure, 2026)</a>
+<a href="/cljsh">cljsh (Clojure/zsh, 2026)</a>
 <br>
 <a href="/swiftpascal">Swift Pascal (Swift, 2026)</a>
 <br>
 <a href="/claudine">Claudine (Swift, 2026)</a>
 <br><a href="/claujure">Claujure (Clojure, 2026)</a>
 <br>
-<a href="/hy-jupyter">Hy Jupyter (VSCode/JavaScript, 2021)</a>
+<a href="/hy-jupyter">Hy Jupyter (JavaScript, 2021)</a>
 <br>
 <a href="/hy-micro">Hy Micro (Hy, 2021)</a>
 <br>
