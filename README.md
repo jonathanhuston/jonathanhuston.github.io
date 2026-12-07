@@ -32,7 +32,8 @@ Interactive fiction parser enhancement:
 
 Tools for development work:
 
-<a href="/red-swift">Swift Red (Swift/Red, 2026)</a>
+<a href="/upto">upto (Clojure, 2026)</a>
+<br><a href="/red-swift">Swift Red (Swift/Red, 2026)</a>
 <br>
 <a href="/cljsh">cljsh (Clojure/zsh, 2026)</a>
 <br>
