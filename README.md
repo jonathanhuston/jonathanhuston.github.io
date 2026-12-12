@@ -11,7 +11,7 @@ Other board and quiz games programmed in a variety of languages:
 <br><a href="/iago">Iago (Racket, 2026)</a>
 <br><a href="/desdemona">Desdemona (Tauri/ClojureScript, 2026)</a>
 <br><a href="/clechecs">Cléchecs (Clojure/cljfx, 2026)</a>
-<br><a href="/jankwins">Jank Wins (jank/cairo, 2026)</a>
+<br><a href="/jankwins">Jank Wins (ClojureNative/cairo, 2026)</a>
 <br><a href="/swiftpong">SwiftPong (Swift, 2026)</a>
 <br><a href="/qirkat-gleam">Qirkat (Gleam, 2026)</a>
 <br><a href="/buzzquiz">Buzzquiz (Swift, 2021)</a>
